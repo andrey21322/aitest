@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kb-001",
+    "title": "Password Reset Instructions",
+    "content": "To reset your password: 1) Navigate to the login page and click 'Forgot Password'. 2) Enter your registered email address. 3) Check your email for a reset link valid for 24 hours. 4) Click the link and enter your new password. Requirements: at least 8 characters, one uppercase, one lowercase, one number. If the email does not arrive within 5 minutes, check your spam folder. For SSO-enabled accounts, password resets must be handled through your identity provider.",
+    "tags": ["password", "reset", "login", "authentication", "forgot", "access", "locked"],
+    "category": "account"
+  },
+  {
+    "id": "kb-002",
+    "title": "Refund and Billing Policy",
+    "content": "Our refund policy: Monthly subscriptions are eligible for a full refund within 7 days of the billing date. Annual subscriptions are eligible for a prorated refund within 30 days. To request a refund, submit through the billing portal or contact support with your invoice number. Refunds are processed within 5-10 business days to the original payment method. API overage charges are non-refundable. For suspected billing errors, our team will investigate and correct within 2 business days.",
+    "tags": ["refund", "billing", "payment", "invoice", "charge", "subscription", "money"],
+    "category": "billing"
+  },
+  {
+    "id": "kb-003",
+    "title": "API Rate Limits and Quota Management",
+    "content": "Rate limits by plan — Free: 100 req/min, 10k/day. Pro: 1000 req/min, 500k/day. Enterprise: custom. When limits are exceeded the API returns HTTP 429 with a Retry-After header. Best practices: implement exponential backoff, cache responses, use bulk endpoints for batch operations. To increase quota, upgrade your plan or contact sales for enterprise arrangements. Rate limit headers (X-RateLimit-Remaining, X-RateLimit-Reset) are included in every response.",
+    "tags": ["api", "rate limit", "quota", "429", "throttling", "requests", "limit exceeded"],
+    "category": "technical"
+  },
+  {
+    "id": "kb-004",
+    "title": "Account Suspension and Reactivation",
+    "content": "Accounts may be suspended for: non-payment (suspended after a 7-day grace period), terms of service violations, or suspicious activity detection. For non-payment: update your payment method in the billing portal to reactivate within 1 hour. For ToS violations: contact support to appeal, reviewed within 2 business days. For security suspensions: complete identity verification through the security portal. While suspended, API access is blocked but data is retained for 90 days.",
+    "tags": ["suspended", "banned", "account", "reactivation", "deactivated", "blocked", "disabled"],
+    "category": "account"
+  },
+  {
+    "id": "kb-005",
+    "title": "Data Export and GDPR Requests",
+    "content": "To export your data: Settings > Privacy > Export Data. You will receive a download link within 24 hours containing all account data in JSON format. For GDPR data deletion requests: submit through Settings > Privacy > Delete Account or email privacy@company.com. Deletion is processed within 30 days per GDPR requirements. Anonymized analytics data may be retained per our privacy policy. Enterprise accounts with DPA agreements should contact their account manager.",
+    "tags": ["export", "gdpr", "data", "privacy", "delete", "download", "compliance", "personal data"],
+    "category": "account"
+  },
+  {
+    "id": "kb-006",
+    "title": "Webhook Integration Setup",
+    "content": "To set up webhooks: 1) Settings > Integrations > Webhooks. 2) Click Add Endpoint and enter your URL. 3) Select events to subscribe to. 4) Save and copy the signing secret. Verify signatures using HMAC-SHA256 to prevent spoofing. Retry policy: failed webhooks are retried up to 5 times with exponential backoff (1m, 5m, 30m, 2h, 8h). Payloads are delivered within 30 seconds of the triggering event. Test your endpoint using the Send Test Event button.",
+    "tags": ["webhook", "integration", "api", "endpoint", "event", "notification", "setup"],
+    "category": "technical"
+  },
+  {
+    "id": "kb-007",
+    "title": "Performance Issues and Latency Troubleshooting",
+    "content": "If experiencing slow API responses: 1) Check status.company.com for ongoing incidents. 2) Verify your network latency (expected p99 < 500ms). 3) Review request size — payloads over 1MB may be slower. 4) Check for rate limit errors (HTTP 429). 5) Consider regional endpoints closer to your infrastructure. For database-heavy operations, use async processing endpoints. If the issue persists, collect request IDs from X-Request-ID headers and contact support with timestamps and affected endpoints.",
+    "tags": ["performance", "slow", "latency", "timeout", "speed", "response time", "lag"],
+    "category": "technical"
+  },
+  {
+    "id": "kb-008",
+    "title": "Subscription Plans and Upgrades",
+    "content": "Available plans — Free (limited features), Pro ($49/mo or $470/yr), Business ($199/mo or $1910/yr), Enterprise (custom). To upgrade: Settings > Billing > Change Plan. Upgrades take effect immediately with prorated billing. Downgrades take effect at the next billing cycle. Enterprise plans include SSO, SLAs, dedicated support, custom rate limits, and compliance documentation. Contact sales@company.com for enterprise pricing and volume discounts.",
+    "tags": ["subscription", "upgrade", "downgrade", "plan", "pricing", "tier", "enterprise", "pro"],
+    "category": "billing"
+  },
+  {
+    "id": "kb-009",
+    "title": "Two-Factor Authentication Setup and Recovery",
+    "content": "Enable 2FA: Settings > Security > Two-Factor Authentication. Supported methods: TOTP authenticator apps (Google Authenticator, Authy), SMS, and hardware security keys (FIDO2/WebAuthn). Recovery codes: download and store 10 single-use recovery codes when enabling 2FA. If locked out: use a recovery code, or contact support with government-issued ID verification. For enterprise accounts with SSO, 2FA is managed by your identity provider. We recommend TOTP over SMS due to SIM-swapping risks.",
+    "tags": ["2fa", "mfa", "two-factor", "authentication", "security", "locked out", "totp", "authenticator"],
+    "category": "account"
+  },
+  {
+    "id": "kb-010",
+    "title": "Service Status and Incident Management",
+    "content": "Check real-time service status at status.company.com. Subscribe to incident notifications via email or Slack on the status page. SLA commitments: Pro (99.5% uptime), Business (99.9% uptime), Enterprise (99.99% uptime). During incidents, our engineering team posts updates every 30 minutes. Post-incident reports are published within 5 business days. For SLA breach compensation, submit a claim through the billing portal within 30 days of the incident. Credits are applied to the next billing cycle.",
+    "tags": ["outage", "status", "incident", "downtime", "sla", "maintenance", "uptime", "service"],
+    "category": "technical"
+  }
+]
